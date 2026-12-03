@@ -18,6 +18,8 @@ const configTv = ConfigTk(
   accento: accento,
   accentoScuro: accentoScuro,
   simbolo: simboloTv,
+  logoOriginale: logoIcona,
+  avvioColorato: true,
   manifestUrl:
       'https://dl.dropboxusercontent.com/scl/fi/wi6jhxoa2cyszr4k1aumb/tv-version.json?rlkey=t2rohkvq5y075r2jnzedif7l9',
   scuro: true,
