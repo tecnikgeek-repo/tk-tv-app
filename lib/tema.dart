@@ -23,7 +23,7 @@ const configTv = ConfigTk(
   manifestUrl:
       'https://dl.dropboxusercontent.com/scl/fi/wi6jhxoa2cyszr4k1aumb/tv-version.json?rlkey=t2rohkvq5y075r2jnzedif7l9',
   scuro: true,
-  altrove: ("C'è anche per Windows e Mac", 'https://pietrodefilippis.it/software/'),
+  altrove: ("C'è anche per Windows, Mac e Linux", 'https://pietrodefilippis.it/software/'),
 );
 
 /// Simbolo di tk-tv: televisore bianco.
