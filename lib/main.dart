@@ -47,7 +47,7 @@ class AppTkTv extends StatelessWidget {
         builder: (_, figlio) => GestureDetector(
           behavior: HitTestBehavior.translucent,
           onTap: () => FocusManager.instance.primaryFocus?.unfocus(),
-          child: figlio,
+          child: ColonnaTablet(child: figlio),
         ),
         theme: temaKit(),
         // menu del testo («Incolla», «Copia») e messaggi di sistema in italiano

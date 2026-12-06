@@ -8,6 +8,7 @@ import 'package:video_player/video_player.dart';
 import 'package:wakelock_plus/wakelock_plus.dart';
 
 import 'canali.dart';
+import 'tema.dart';
 
 const _uaPredefinito = 'Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) tk-tv';
 const _attesaComandi = Duration(milliseconds: 4000);
@@ -40,6 +41,7 @@ class _SchermataPlayerState extends State<SchermataPlayer> with WidgetsBindingOb
     SystemChrome.setPreferredOrientations([DeviceOrientation.landscapeLeft, DeviceOrientation.landscapeRight]);
     SystemChrome.setEnabledSystemUIMode(SystemUiMode.immersiveSticky);
     WakelockPlus.enable();
+    schermoInteroSi();
     _apri();
   }
 
@@ -50,6 +52,7 @@ class _SchermataPlayerState extends State<SchermataPlayer> with WidgetsBindingOb
     _video?.dispose();
     _focus.dispose();
     WakelockPlus.disable();
+    schermoInteroNo();
     SystemChrome.setPreferredOrientations([]);
     SystemChrome.setEnabledSystemUIMode(SystemUiMode.edgeToEdge);
     super.dispose();
